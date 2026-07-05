@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Analytics Dashboard</title>
+
+<style>
+
+body{
+    font-family:Arial;
+    background:#f4f6f9;
+    margin:0;
+}
+
+.header{
+    background:#2c3e50;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.stats{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+
+.stat-card{
+    background:white;
+    width:220px;
+    margin:10px;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.modules{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.card{
+    background:white;
+    width:250px;
+    margin:15px;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.btn{
+    display:inline-block;
+    margin-top:10px;
+    padding:10px 15px;
+    background:#3498db;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>🎓 Smart Institution Dashboard</h1>
+</div>
+
+<div class="stats">
+
+    <div class="stat-card">
+        <h2>👨 Students</h2>
+        <h1>{{ student_count }}</h1>
+    </div>
+
+    <div class="stat-card">
+        <h2>🧠 Skills</h2>
+        <h1>{{ skill_count }}</h1>
+    </div>
+
+    <div class="stat-card">
+        <h2>😌 Stress</h2>
+        <h1>{{ stress_count }}</h1>
+    </div>
+
+    <div class="stat-card">
+        <h2>👨‍🏫 Absences</h2>
+        <h1>{{ faculty_count }}</h1>
+    </div>
+
+</div>
+
+<div class="modules">
+
+    <div class="card">
+        <h2>📊 Attendance</h2>
+        <a class="btn" href="/attendance">Open</a>
+    </div>
+
+    <div class="card">
+        <h2>🧠 Skills</h2>
+        <a class="btn" href="/skills">Open</a>
+    </div>
+
+    <div class="card">
+        <h2>😌 Stress</h2>
+        <a class="btn" href="/stress">Open</a>
+    </div>
+
+    <div class="card">
+        <h2>📅 Timetable</h2>
+        <a class="btn" href="/timetable">Open</a>
+    </div>
+
+    <div class="card">
+        <h2>👨‍🏫 Faculty</h2>
+        <a class="btn" href="/faculty">Open</a>
+    </div>
+
+    <div class="card">
+        <h2>🚀 Free Period AI</h2>
+        <a class="btn" href="/freeperiod">Open</a>
+    </div>
+
+</div>
+
+</body>
+</html>

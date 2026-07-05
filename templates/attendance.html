@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance System</title>
+</head>
+<body>
+
+<h1>Attendance System 📊</h1>
+
+<h3>Add Student</h3>
+
+<form method="POST" action="/add_student">
+    <input type="text" name="name" placeholder="Student Name" required>
+    <button type="submit">Add</button>
+</form>
+
+<hr>
+
+<h3>Students</h3>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Present</th>
+        <th>Total</th>
+        <th>%</th>
+        <th>Action</th>
+    </tr>
+
+    {% for s in students %}
+    <tr>
+        <td>{{ s[0] }}</td>
+        <td>{{ s[1] }}</td>
+        <td>{{ s[2] }}</td>
+        <td>{{ s[3] }}</td>
+
+        <td>
+            {% if s[3] == 0 %}
+                0%
+            {% else %}
+                {{ (s[2] / s[3] * 100) | round(2) }}%
+            {% endif %}
+        </td>
+
+        <td>
+            <a href="/mark/{{ s[0] }}/present">✔ Present</a>
+            |
+            <a href="/mark/{{ s[0] }}/absent">❌ Absent</a>
+        </td>
+    </tr>
+    {% endfor %}
+</table>
+
+</body>
+</html>

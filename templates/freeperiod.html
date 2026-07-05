@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Free Period AI</title>
+</head>
+
+<body>
+
+<h1>🚀 Smart Free Period System</h1>
+
+<h2>Faculty Absence Records</h2>
+
+{% for f in faculty %}
+
+<p>
+<b>{{ f[1] }}</b>
+-
+{{ f[2] }}
+-
+{{ f[3] }}
+</p>
+
+{% endfor %}
+
+<hr>
+
+<h2>Student Recommendations</h2>
+
+{% for r in recommendations %}
+
+<p>
+
+<b>{{ r[0] }}</b>
+
+<br>
+
+Interest:
+{{ r[1] }}
+
+<br>
+
+Recommended Skills:
+{{ r[2] }}
+
+</p>
+
+<hr>
+
+{% endfor %}
+
+</body>
+</html>

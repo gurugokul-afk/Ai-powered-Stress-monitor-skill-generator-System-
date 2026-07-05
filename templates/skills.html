@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Skill Suggestion System</title>
+</head>
+<body>
+
+<h1>Skill Recommendation System 🧠</h1>
+
+<form method="POST" action="/add_skill">
+    <input type="text" name="name" placeholder="Student Name" required>
+    <input type="text" name="interest" placeholder="Interest (e.g AI, Sports, Coding)" required>
+    <button type="submit">Submit</button>
+</form>
+
+<hr>
+
+<h2>Student Interests</h2>
+
+{% for s in skills %}
+    <p>
+        <b>{{ s[1] }}</b> → {{ s[2] }}
+    </p>
+{% endfor %}
+
+</body>
+</html>
